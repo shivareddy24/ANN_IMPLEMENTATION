@@ -1,5 +1,6 @@
-pandas
-numpy
-scikit-learn
 streamlit
-matplotlib
+tensorflow
+numpy
+pandas
+scikit-learn
+joblib
